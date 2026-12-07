@@ -10,18 +10,18 @@
 <img src="https://skillicons.dev/icons?i=py,sklearn,opencv" alt="Python, scikit-learn, OpenCV" />
 
 ### LLMs & Agents
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge) ![FAISS](https://img.shields.io/badge/FAISS-7C3AED?style=for-the-badge) ![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-7C3AED?style=for-the-badge) ![spaCy](https://img.shields.io/badge/spaCy-7C3AED?style=for-the-badge) ![Function Calling](https://img.shields.io/badge/Function%20Calling-7C3AED?style=for-the-badge)
+<img src="assets/llm.svg" alt="RAG, FAISS, SentenceTransformers, spaCy, Function Calling" />
 
 ### Web & Backend
 <img src="https://skillicons.dev/icons?i=angular,nestjs,fastapi,postgres" alt="Angular, NestJS, FastAPI, PostgreSQL" />
 
 ### Cloud & Tools
-<img src="https://skillicons.dev/icons?i=azure,git,github,latex" alt="Azure, Git, GitHub, LaTeX" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,latex" alt="Docker, Git, GitHub, LaTeX" />
 
 ## 🤝 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Email](https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![Email](assets/email.svg)](mailto:YOUR-EMAIL)
 
 **💬 Let’s build something together!**
 
