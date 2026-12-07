@@ -1,43 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EC4899&height=220&section=header&text=Aya%20Gaha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Aya Gaha" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EC4899&height=220&section=header&text=Hi%2C%20it%27s%20Aya&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Hi, it’s Aya" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+welcome+%F0%9F%91%8B;Software+Engineering+student+%40+INSAT;Building+software+with+AI+inside;Curious.+Ambitious.+Always+learning." alt="Welcome! Software Engineering student at INSAT, building software with AI inside" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=%24%20whoami;%3E%20Aya%20Gaha;%24%20cat%20role.txt;%3E%20Software%20Engineering%20Student%20%7C%20AI%20Builder;%24%20echo%20%24MINDSET;%3E%20curious%2C%20ambitious%2C%20always%20shipping" alt="Aya Gaha, software engineering student and AI builder" />
 
-</div>
+## 🛠️ Tech Stack
 
-I like turning ideas into systems that actually work: from the data and the model to the API around it. I’m curious, I learn by building, and I’m happiest when a stubborn bug finally gives up.
+### Machine Learning & Data
+<img src="https://skillicons.dev/icons?i=py,sklearn,opencv" alt="Python, scikit-learn, OpenCV" />
 
-## 🚀 What I’ve built
+### LLMs & Agents
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge) ![FAISS](https://img.shields.io/badge/FAISS-7C3AED?style=for-the-badge) ![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-7C3AED?style=for-the-badge) ![spaCy](https://img.shields.io/badge/spaCy-7C3AED?style=for-the-badge) ![Function Calling](https://img.shields.io/badge/Function%20Calling-7C3AED?style=for-the-badge)
 
-| Project | What it does | Built with |
-|---|---|---|
-| **ClaimGuard AI** | 🏆 Top 3 at CSTAM 3.0 × Velodoc, with a team of 5 | AI · Teamwork |
-| **CareerMate AI** | Explainable ATS engine mixing deterministic scoring with LLM suggestions | FastAPI · NestJS · RAG · PostgreSQL |
-| **Document Scanner** | Detects a page in a photo, lets you adjust corners, then flattens it | Python · OpenCV |
-| **InsureAI** | Hackathon classifier trained on ~60k rows | LightGBM |
-| **GameBot** | Semantic game recommendation engine | FAISS · spaCy |
+### Web & Backend
+<img src="https://skillicons.dev/icons?i=angular,nestjs,fastapi,postgres" alt="Angular, NestJS, FastAPI, PostgreSQL" />
 
-## 🛠️ Toolbox
+### Cloud & Tools
+<img src="https://skillicons.dev/icons?i=azure,git,github,latex" alt="Azure, Git, GitHub, LaTeX" />
 
-<p align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,nestjs,postgres,opencv,git,github" alt="Python, FastAPI, NestJS, PostgreSQL, OpenCV, Git, GitHub" /></p>
+## 🤝 Connect with me
 
-**AI/ML:** LightGBM · SentenceTransformers · FAISS · spaCy · RAG
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge)](https://www.linkedin.com/in/YOUR-HANDLE)
+[![Email](https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 
-## 🌱 Right now
-
-- Exploring LLM agents and function calling
-- Going further on taking AI from notebook to production
-
-## 📚 Certifications
-
-Machine Learning Specialization (Stanford / DeepLearning.AI) · NVIDIA Deep Learning · HCDA (100%) · Google Cloud · McKinsey Forward
-
-## 🤝 Let’s connect
-
-I’m open to internships, hackathons and interesting collaborations.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+**💬 Let’s build something together!**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EC4899&height=120&section=footer" width="100%" alt="" />
+
+</div>
