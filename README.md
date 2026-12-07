@@ -30,8 +30,8 @@
 
 ## 🤝 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Email](assets/email.svg)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge)](https://www.linkedin.com/in/aya-gaha/)
+[![Email](assets/email.svg)](mailto:ayagaha1@gmail.com)
 
 **💬 Let’s build something together!**
 
