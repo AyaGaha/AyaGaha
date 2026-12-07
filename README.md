@@ -12,7 +12,8 @@
 `LightGBM`
 
 ### AI: Computer Vision & LLMs
-<img src="https://skillicons.dev/icons?i=tensorflow" height="48" alt="TensorFlow" title="TensorFlow" /> <img src="https://skillicons.dev/icons?i=pytorch" height="48" alt="PyTorch" title="PyTorch" /> <img src="https://skillicons.dev/icons?i=opencv" height="48" alt="OpenCV" title="OpenCV" /> <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="48" alt="Hugging Face" title="Hugging Face" />
+<!-- <img src="https://skillicons.dev/icons?i=tensorflow" height="48" alt="TensorFlow" title="TensorFlow" /> <img src="https://skillicons.dev/icons?i=pytorch" height="48" alt="PyTorch" title="PyTorch" /> -->
+<img src="https://skillicons.dev/icons?i=opencv" height="48" alt="OpenCV" title="OpenCV" /> <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="48" alt="Hugging Face" title="Hugging Face" />
 
 `RAG` · `FAISS` · `SentenceTransformers` · `spaCy` · `Function Calling`
 
